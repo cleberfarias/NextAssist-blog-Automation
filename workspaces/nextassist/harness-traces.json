@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:57:20.243Z",
+  "updatedAt": "2026-12-02T11:51:53.581Z",
   "traces": [
     {
       "runId": "3c82d42b-9ebe-4e51-90f6-5c5f399e1333",
@@ -1427,6 +1427,27 @@
       ],
       "costUsd": 0,
       "finishedAt": "2026-12-01T03:57:20.242Z",
+      "error": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+    },
+    {
+      "runId": "35fb7b96-00c3-4ba4-9300-8ce3d385c981",
+      "workspaceId": "nextassist",
+      "agent": "marketing-director",
+      "goal": "replenish_content_backlog",
+      "startedAt": "2026-12-02T11:51:49.495Z",
+      "status": "failed",
+      "steps": [
+        {
+          "index": 1,
+          "skill": "marketing.generate_content_backlog",
+          "startedAt": "2026-12-02T11:51:49.495Z",
+          "finishedAt": "2026-12-02T11:51:53.580Z",
+          "status": "failed",
+          "error": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+        }
+      ],
+      "costUsd": 0,
+      "finishedAt": "2026-12-02T11:51:53.580Z",
       "error": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
     }
   ]
