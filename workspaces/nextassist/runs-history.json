@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-12T06:36:30.983Z",
+    "origem": "action",
+    "iniciadoEm": "2026-12-12T06:36:30.983Z",
+    "finalizadoEm": "2026-12-12T06:36:39.786Z",
+    "tema": "Como cadastrar e avaliar fornecedores de peças para celular",
+    "status": "falhou",
+    "slug": null,
+    "erro": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+    "eventos": [
+      {
+        "agent": "marketing-director",
+        "status": "working",
+        "message": "Backlog com 4 tópico(s) pendente(s) (mínimo: 5) — analisando contexto do workspace via Agent Harness...",
+        "timestamp": "2026-12-12T06:36:31.005Z"
+      },
+      {
+        "agent": "marketing-director",
+        "status": "error",
+        "message": "Falha ao gerar backlog de conteúdo: Marketing Director bloqueado pelo Harness: 429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "timestamp": "2026-12-12T06:36:35.916Z"
+      },
+      {
+        "agent": "pesquisa-mercado",
+        "status": "working",
+        "tema": "Como cadastrar e avaliar fornecedores de peças para celular",
+        "message": "Buscando o que os concorrentes publicaram...",
+        "timestamp": "2026-12-12T06:36:35.918Z"
+      },
+      {
+        "agent": "publicador",
+        "status": "error",
+        "message": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "timestamp": "2026-12-12T06:36:39.785Z"
+      }
+    ],
+    "usage": {
+      "model": "claude-sonnet-5",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "webSearchRequests": 0,
+      "estimatedUsd": 0,
+      "fallbackCount": 0
+    },
+    "backlog": {
+      "skipped": false,
+      "pendingBefore": 4,
+      "generated": 0,
+      "discardedDuplicates": 0,
+      "discardedForbidden": 0,
+      "discardedInvalid": 0,
+      "pendingAfter": 4,
+      "error": "Marketing Director bloqueado pelo Harness: 429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+    }
+  },
+  {
     "id": "2026-12-11T06:39:29.759Z",
     "origem": "action",
     "iniciadoEm": "2026-12-11T06:39:29.759Z",
@@ -6195,51 +6252,6 @@
         "status": "error",
         "message": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
         "timestamp": "2026-09-04T13:28:18.990Z"
-      }
-    ],
-    "usage": {
-      "model": "claude-sonnet-5",
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "cacheCreationInputTokens": 0,
-      "cacheReadInputTokens": 0,
-      "webSearchRequests": 0,
-      "estimatedUsd": 0,
-      "fallbackCount": 0
-    },
-    "backlog": {
-      "skipped": true,
-      "pendingBefore": 15,
-      "generated": 0,
-      "discardedDuplicates": 0,
-      "discardedForbidden": 0,
-      "discardedInvalid": 0,
-      "pendingAfter": 15,
-      "error": null
-    }
-  },
-  {
-    "id": "2026-09-03T13:29:20.988Z",
-    "origem": "action",
-    "iniciadoEm": "2026-09-03T13:29:20.988Z",
-    "finalizadoEm": "2026-09-03T13:29:26.260Z",
-    "tema": "Ordem de serviço online para assistência técnica: o que precisa ter",
-    "status": "falhou",
-    "slug": null,
-    "erro": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-    "eventos": [
-      {
-        "agent": "pesquisa-mercado",
-        "status": "working",
-        "tema": "Ordem de serviço online para assistência técnica: o que precisa ter",
-        "message": "Buscando o que os concorrentes publicaram...",
-        "timestamp": "2026-09-03T13:29:21.006Z"
-      },
-      {
-        "agent": "publicador",
-        "status": "error",
-        "message": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-        "timestamp": "2026-09-03T13:29:26.258Z"
       }
     ],
     "usage": {
