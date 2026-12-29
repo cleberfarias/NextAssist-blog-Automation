@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-29T20:51:19.982Z",
+    "origem": "action",
+    "iniciadoEm": "2026-12-29T20:51:19.982Z",
+    "finalizadoEm": "2026-12-29T20:51:26.910Z",
+    "tema": "Como cadastrar e avaliar fornecedores de peças para celular",
+    "status": "falhou",
+    "slug": null,
+    "erro": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+    "eventos": [
+      {
+        "agent": "marketing-director",
+        "status": "working",
+        "message": "Backlog com 4 tópico(s) pendente(s) (mínimo: 5) — analisando contexto do workspace via Agent Harness...",
+        "timestamp": "2026-12-29T20:51:19.995Z"
+      },
+      {
+        "agent": "marketing-director",
+        "status": "error",
+        "message": "Falha ao gerar backlog de conteúdo: Marketing Director bloqueado pelo Harness: 429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "timestamp": "2026-12-29T20:51:23.520Z"
+      },
+      {
+        "agent": "pesquisa-mercado",
+        "status": "working",
+        "tema": "Como cadastrar e avaliar fornecedores de peças para celular",
+        "message": "Buscando o que os concorrentes publicaram...",
+        "timestamp": "2026-12-29T20:51:23.522Z"
+      },
+      {
+        "agent": "publicador",
+        "status": "error",
+        "message": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "timestamp": "2026-12-29T20:51:26.910Z"
+      }
+    ],
+    "usage": {
+      "model": "claude-sonnet-5",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "webSearchRequests": 0,
+      "estimatedUsd": 0,
+      "fallbackCount": 0
+    },
+    "backlog": {
+      "skipped": false,
+      "pendingBefore": 4,
+      "generated": 0,
+      "discardedDuplicates": 0,
+      "discardedForbidden": 0,
+      "discardedInvalid": 0,
+      "pendingAfter": 4,
+      "error": "Marketing Director bloqueado pelo Harness: 429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+    }
+  },
+  {
     "id": "2026-12-28T23:25:23.114Z",
     "origem": "action",
     "iniciadoEm": "2026-12-28T23:25:23.114Z",
@@ -5847,124 +5904,6 @@
       "discardedForbidden": 0,
       "discardedInvalid": 0,
       "pendingAfter": 7,
-      "error": null
-    }
-  },
-  {
-    "id": "2026-09-19T13:25:55.813Z",
-    "origem": "action",
-    "iniciadoEm": "2026-09-19T13:25:55.813Z",
-    "finalizadoEm": "2026-09-19T13:29:47.259Z",
-    "tema": "Checklist de entrega do celular consertado: testes e confirmação do cliente",
-    "status": "publicado",
-    "slug": "checklist-entrega-celular-consertado",
-    "erro": null,
-    "eventos": [
-      {
-        "agent": "pesquisa-mercado",
-        "status": "working",
-        "tema": "Checklist de entrega do celular consertado: testes e confirmação do cliente",
-        "message": "Buscando o que os concorrentes publicaram...",
-        "timestamp": "2026-09-19T13:25:55.830Z"
-      },
-      {
-        "agent": "pesquisa-mercado",
-        "status": "done",
-        "message": "**Busca realizada em 19 de setembro de 2026:**\n\n- **A MarkupEmpresa tem a cobertura mais direta do tema:** recomenda testar a função reparada, realizar um teste geral, verificar novos defeitos, limpar o aparelho e mudar a OS para “pronto pa",
-        "timestamp": "2026-09-19T13:26:38.143Z"
-      },
-      {
-        "agent": "pesquisa-pauta",
-        "status": "working",
-        "message": "Definindo título, ângulo e estrutura...",
-        "timestamp": "2026-09-19T13:26:38.144Z"
-      },
-      {
-        "agent": "pesquisa-pauta",
-        "status": "done",
-        "message": "Título: Checklist entrega celular consertado: testes e aceite",
-        "timestamp": "2026-09-19T13:27:00.106Z"
-      },
-      {
-        "agent": "redator",
-        "status": "working",
-        "message": "Escrevendo o rascunho...",
-        "timestamp": "2026-09-19T13:27:00.107Z"
-      },
-      {
-        "agent": "redator",
-        "status": "done",
-        "message": "Um bom checklist entrega celular consertado evita a situação clássica: o aparelho entra com a tela quebrada, sai com a tela nova e, na retirada, o cliente reclama que a câmera “já não estava funcionan...",
-        "timestamp": "2026-09-19T13:27:55.892Z"
-      },
-      {
-        "agent": "editor-seo",
-        "status": "working",
-        "message": "Revisando e adicionando links internos...",
-        "timestamp": "2026-09-19T13:27:55.893Z"
-      },
-      {
-        "agent": "editor-seo",
-        "status": "done",
-        "message": "Slug: checklist-entrega-celular-consertado · Tags: ordem de serviço, checklist de entrega, assistência técnica de celular, garantia de conserto",
-        "timestamp": "2026-09-19T13:28:35.112Z"
-      },
-      {
-        "agent": "publicador",
-        "status": "working",
-        "message": "Gerando capa e publicando no blog...",
-        "timestamp": "2026-09-19T13:28:35.113Z"
-      },
-      {
-        "agent": "publicador",
-        "status": "done",
-        "message": "Publicado em /blog/checklist-entrega-celular-consertado",
-        "timestamp": "2026-09-19T13:29:31.110Z"
-      },
-      {
-        "agent": "instagram",
-        "status": "working",
-        "message": "Gerando Reel a partir do conteúdo publicado...",
-        "timestamp": "2026-09-19T13:29:31.110Z"
-      },
-      {
-        "agent": "instagram",
-        "status": "done",
-        "message": "submitted — Reel enviado ao HeyGen, aguardando renderização. videoId=61d4a7496ba1e4e33a759fdaf8c1cc51",
-        "timestamp": "2026-09-19T13:29:42.651Z"
-      },
-      {
-        "agent": "indexador",
-        "status": "working",
-        "message": "Notificando o Google e reenviando o sitemap...",
-        "timestamp": "2026-09-19T13:29:42.652Z"
-      },
-      {
-        "agent": "indexador",
-        "status": "done",
-        "message": "URL pública: confirmada · URL no sitemap: confirmada · sitemap enviado ao Search Console · indexação: aguardando decisão do Google",
-        "timestamp": "2026-09-19T13:29:47.256Z"
-      }
-    ],
-    "usage": {
-      "model": "gpt-5.6",
-      "inputTokens": 44080,
-      "outputTokens": 10832,
-      "cacheCreationInputTokens": 0,
-      "cacheReadInputTokens": 0,
-      "webSearchRequests": 5,
-      "estimatedUsd": 0.34471999999999997,
-      "fallbackCount": 0,
-      "provider": "openai"
-    },
-    "backlog": {
-      "skipped": true,
-      "pendingBefore": 8,
-      "generated": 0,
-      "discardedDuplicates": 0,
-      "discardedForbidden": 0,
-      "discardedInvalid": 0,
-      "pendingAfter": 8,
       "error": null
     }
   }
